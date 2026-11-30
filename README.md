@@ -1,13 +1,55 @@
-# grazioso-salvare-rescue-dashboard
-Interactive animal rescue dashboard built with Python, MongoDB, and Dash to filter, visualize, and map shelter data for decision support.
+# Grazioso Salvare – Animal Rescue Dashboard
 
-## Reflection
+## Project Overview
 
-### How do you write programs that are maintainable, readable, and adaptable? Especially consider your work on the CRUD Python module from Project One, which you used to connect the dashboard widgets to the database in Project Two. What were the advantages of working in this way? How else could you use this CRUD Python module in the future?
-I write programs that are maintainable and readable by separating responsibilities into different parts of the code. In this project, I used a CRUD Python module to handle all database interactions instead of placing that logic directly inside the dashboard. This made the code easier to follow because the dashboard focuses on user interaction and visualization, while the CRUD module handles data access. The advantage of working this way is that it keeps the code organized and easier to update. If changes are needed in the database logic, they can be made in one place without affecting the rest of the application. This also reduces the chances of errors and makes debugging simpler.
+An interactive, database-driven dashboard developed to help animal rescue organizations identify dogs that meet specialized rescue training criteria. The application integrates MongoDB with a Python-based dashboard to support efficient data filtering, visualization, and decision-making.
 
-### How do you approach a problem as a computer scientist? Consider how you approached the database or dashboard requirements that Grazioso Salvare requested. How did your approach to this project differ from previous assignments in other courses? What techniques or strategies would you use in the future to create databases to meet other client requests?
-I approach problems by breaking them down into smaller, manageable parts and focusing on how each part contributes to the overall system. For this project, I started by understanding the requirements from Grazioso Salvare and then planned how the database, filtering logic, and dashboard components would work together. This project differed from earlier assignments because it required integrating multiple systems instead of solving isolated problems. I had to consider how data flows from the database into the dashboard and how user interactions impact what is displayed. In the future, I would continue using this approach by clearly defining requirements first, designing the data structure, and then building features step by step. Testing each part along the way ensures that the final system works as expected and meets client needs.
+## Key Features
 
-### What do computer scientists do, and why does it matter? How would your work on this type of project help a company, like Grazioso Salvare, to do their work better?
-Computer scientists design and build systems that turn data into useful tools. Their work matters because it helps organizations make better decisions and operate more efficiently. In this project, the dashboard helps a company like Grazioso Salvare quickly identify dogs that meet specific rescue training criteria. Instead of manually reviewing large amounts of data, users can filter results and immediately see relevant information through charts and maps. This improves efficiency by reducing the time spent searching for data and allows the organization to focus more on its mission. Projects like this demonstrate how software can directly support real-world operations and improve decision-making.
+- Interactive animal shelter data dashboard
+- Rescue-specific search and filtering
+- MongoDB database integration
+- Reusable Python CRUD module
+- Interactive charts and data visualization
+- Geographic mapping of animal locations
+- Modular application architecture
+- Database-driven dashboard components
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| MongoDB | NoSQL database management |
+| PyMongo | Python database connectivity |
+| Dash | Interactive dashboard development |
+| Plotly | Data visualization |
+| Jupyter Notebook | Development and execution |
+
+## Project Structure
+
+| File | Description |
+|---|---|
+| `animal_shelter.py` | Reusable database CRUD module |
+| `rescue_dashboard.ipynb` | Interactive dashboard application |
+| `Grazioso-Salvare-Dashboard-Report.docx` | Project documentation |
+| `README.md` | Project overview and reflection |
+| `LICENSE` | MIT License |
+
+## Software Engineering Concepts
+
+- Object-oriented programming
+- Separation of concerns
+- Database integration
+- Modular software development
+- Data-driven application design
+- Requirements analysis
+- Maintainability and code reusability
+
+## Business Value
+
+The dashboard reduces the need to manually review animal shelter records by providing interactive tools for identifying potential rescue training candidates. Its modular architecture also allows the database integration component to be reused in future applications.
+
+## Academic Background
+
+Developed as part of CS-340: Client/Server Development at Southern New Hampshire University.
